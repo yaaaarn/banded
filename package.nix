@@ -9,7 +9,7 @@ buildGoModule {
 
   src = ./.;
 
-  vendorHash = lib.fakeHash;
+  vendorHash = "sha256-Zwp+YJqyAHRNIxtCZbqPcqvDhi03dhI/Nu+NcaMtg4c=";
 
   postInstall = ''
     wrapProgram $out/bin/banded \
