@@ -2,6 +2,7 @@
   lib,
   buildGoModule,
   unzip,
+  makeBinaryWrapper,
 }:
 buildGoModule {
   pname = "banded";
@@ -10,6 +11,8 @@ buildGoModule {
   src = ./.;
 
   vendorHash = "sha256-Zwp+YJqyAHRNIxtCZbqPcqvDhi03dhI/Nu+NcaMtg4c=";
+
+  nativeBuildInputs = [ makeBinaryWrapper ];
 
   postInstall = ''
     wrapProgram $out/bin/banded \
